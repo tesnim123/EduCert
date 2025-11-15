@@ -1,1 +1,1 @@
-# EduCert
+# EduCert readme
